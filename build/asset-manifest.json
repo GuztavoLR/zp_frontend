@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/static/css/main.c11bceaa.css",
+    "main.js": "/static/js/main.e75a9c84.js",
+    "static/js/361.54585a09.chunk.js": "/static/js/361.54585a09.chunk.js",
+    "static/js/359.9af2dc56.chunk.js": "/static/js/359.9af2dc56.chunk.js",
+    "static/js/234.b84e27b1.chunk.js": "/static/js/234.b84e27b1.chunk.js",
+    "static/media/whatss.png": "/static/media/whatss.d1038eb1bce26b4dab85.png",
+    "static/media/hands.png": "/static/media/hands.1693ee69b261a4d06371.png",
+    "static/media/logo_escura.png": "/static/media/logo_escura.3c4cc5908f645f6ec936.png",
+    "index.html": "/index.html",
+    "main.c11bceaa.css.map": "/static/css/main.c11bceaa.css.map",
+    "main.e75a9c84.js.map": "/static/js/main.e75a9c84.js.map",
+    "361.54585a09.chunk.js.map": "/static/js/361.54585a09.chunk.js.map",
+    "359.9af2dc56.chunk.js.map": "/static/js/359.9af2dc56.chunk.js.map",
+    "234.b84e27b1.chunk.js.map": "/static/js/234.b84e27b1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c11bceaa.css",
+    "static/js/main.e75a9c84.js"
+  ]
+}

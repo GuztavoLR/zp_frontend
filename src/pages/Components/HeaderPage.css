@@ -1,0 +1,46 @@
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    background: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.whatss {
+    max-width: 200px;
+    padding: 0.5rem;
+    border-radius: 10px;
+    background-color: #0044FF;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.whatss img {
+    width: 40px;
+    height: 40px;
+}
+
+.whatss h6 {
+    margin: 0;
+    white-space: nowrap;
+}
+
+.whatss h6 a {
+    color: white;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 0.5rem;
+    }
+
+    .whatss {
+        max-width: 100%;
+    }
+}

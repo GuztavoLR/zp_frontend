@@ -1,0 +1,85 @@
+div.flex-dashboard {
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh; /* Alterado para vh para garantir altura total */
+    width: 100%;
+}
+
+.sidebar {
+    display: block;
+    min-height: 100vh; /* Garante altura mínima da viewport */
+    height: 100%; /* Fallback */
+    width: 240px;
+    background-color: #2a3042;
+    position: sticky; /* Mantém fixo durante scroll */
+    top: 0;
+    left: 0;
+}
+
+.sidebar .sidebar-title {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 30px;
+    padding-top: 30px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Adicionado para separação visual */
+}
+
+.sidebar .sidebar-title img {
+    height: 50px;
+    width: 170px;
+}
+
+div.menu {
+    height: calc(100vh - 120px); /* Calcula altura menos o header */
+    overflow-y: auto; /* Permite scroll se necessário */
+}
+
+div.menu ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+div.menu ul li {
+    padding: 15px 20px; /* Aumentado padding lateral */
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-size: small;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05); /* Linha divisória sutil */
+    transition: all 0.3s; /* Suaviza transições */
+}
+
+div.menu ul li:hover {
+    background-color: rgba(255, 255, 255, 0.05); /* Efeito hover */
+}
+
+div.menu ul li svg, 
+div.menu ul li img {
+    color: #6e768e;
+    font-size: 15px;
+    min-width: 25px; /* Garante alinhamento dos ícones */
+}
+
+div.menu ul li a {
+    color: #6e768e;
+    margin-left: 15px;
+    text-decoration: none;
+    width: 100%;
+}
+
+div.menu ul li a:hover {
+    color: #fff;
+}
+
+.active {
+    background: rgba(255, 255, 255, 0.1) !important; /* Mais visível no dark theme */
+    border-left: 3px solid #4d8eff; /* Destaque visual */
+}
+
+.active a, .active svg {
+    color: white !important;
+}

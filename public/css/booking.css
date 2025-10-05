@@ -1,0 +1,179 @@
+.form{
+    display: flex;
+    column-gap: 1.5em;
+    row-gap: 1.5em;
+    padding: 0;
+}
+
+.titulo-texto{
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/*Seção Pedido Reserva*/
+
+.pedido-reserva{
+    text-align: center;
+    background-color: white;
+    border-radius: 10px;
+    padding: 1em;
+}
+
+.titulo-secao{
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin: 1em 0;
+}
+
+
+.topo{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1em;
+}
+
+/*
+.topo{
+    display: flex;
+    justify-content: space-between;
+}
+*/
+
+.item-reserva{
+    display: flex;
+    text-align: start;
+    column-gap: 5em;
+}
+
+.item-reserva__titulo{
+    width: 12em;
+}
+
+/*Seção Ajuste Reserva*/
+
+.ajuste-reserva{
+    text-align: center;
+    background-color: white;
+    border-radius: 10px;
+    padding: 1em;
+}
+
+.item-ajuste{
+    margin: .5em 0;
+}
+
+.item-ajuste input{
+    width: 80%;
+}
+
+.espacamento{
+    padding-left: .5em;
+}
+
+.item-ajuste__titulo{
+    width: 80%;
+    display: inline-block;
+    text-align: start;
+    font-size: 14px;
+    margin: 0.1em;
+}
+
+.valor-frete{
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin: 1em 0;
+}
+
+.preco{
+    font-size: 1.5em;
+}
+
+/*Dados Embarcador*/
+
+.dados-embarcador{
+    text-align: center;
+    margin: 1em 0 0 0;
+    background-color: white;
+    border-radius: 10px;
+    padding: 1em 1em 2em 1em;
+}
+
+.titulo-secao__embarcador{
+    text-align: start;
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin: 1em 0;
+}
+
+.item-embarcador{
+    display: flex;
+    align-items: center;
+    column-gap: 5em;
+    margin-bottom: 0.3em;
+}
+
+.item-embarcador input{
+    padding: 0.5em;
+}
+
+.item-embarcador__titulo{
+    width: 12em;
+    margin: 0;
+    text-align: start;
+}
+
+.botao{
+    margin-top: 1em;
+}
+
+/* Sucesso Pedido*/
+
+.botao-sair{
+    display: flex
+}
+
+.container-card{
+    height: calc(100vh - 90px);
+    background-color: #F7F7F7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card{
+    align-items: center;
+    background-color: white;
+    width: 900px;
+    height: 500px;
+
+    -webkit-box-shadow: -1px 3px 15px 3px rgba(0,0,0,0.22);
+    -moz-box-shadow: -1px 3px 15px 3px rgba(0,0,0,0.22);
+    box-shadow: -1px 3px 15px 3px rgba(0,0,0,0.22);
+}
+
+.titulo{
+    margin-bottom: 1em;
+}
+
+.texto{
+    margin: 0.1em 0;
+    font-size: 18px;
+}
+
+.img-tick{
+    margin: 0.5em 0;
+    align-self: center;
+}
+
+.input_selecao {
+    background-color: white;
+    width: 100%;
+}
+
+.logo-contato{
+    margin: 2em 0;
+}
